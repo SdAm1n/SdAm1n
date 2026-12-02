@@ -1,6 +1,6 @@
 # Hi, I'm Sadikul Amin Sadman 👋
 
-### Computer Science & Engineering Graduate | AI/ML Enthusiast | NLP, LLM and CV Researcher
+### Computer Science & Engineering Graduate | NLP, LLM and CV Researcher
 
 I build intelligent systems and practical software with a focus on **Natural Language Processing (NLP)**, **Large Language Models (LLMs)**, **Machine Learning**, **Deep Learning**, and **Computer Vision**.
 
